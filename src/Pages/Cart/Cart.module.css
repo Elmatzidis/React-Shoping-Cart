@@ -1,0 +1,163 @@
+.cartContainer {
+  width: min(1200px, 90%);
+  margin: 40px auto;
+}
+
+.heading {
+  color: #f1f1f3;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.cartGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 380px;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #202127;
+  border: 1px solid #383941;
+  border-radius: 12px;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background-color: #272830;
+  border-color: #777985;
+}
+
+.title {
+  width: 100%;
+  min-height: 48px;
+  margin: 0 0 12px;
+  color: #f1f1f3;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 190px;
+  padding: 10px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+}
+
+.img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.price {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.quantity {
+  color: #a5a6af;
+  font-size: 0.9rem;
+}
+
+.subtotal {
+  margin-top: auto;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.emptyCart {
+  width: min(600px, 90%);
+  margin: 100px auto;
+  text-align: center;
+  color: #f1f1f3;
+}
+
+.emptyCart p {
+  color: #a5a6af;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 0.75rem;
+  margin-top: 18px;
+}
+
+/* Shared button styling */
+.buttons button {
+  flex: 1;
+  min-width: 0;
+  padding: 11px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.buttons button:hover {
+  transform: translateY(-2px);
+}
+
+.buttons button:active {
+  transform: translateY(0);
+}
+
+.buttons button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+/* Add button */
+.add {
+  background-color: #3478f6;
+  color: #ffffff;
+  border: 1px solid #3478f6;
+}
+
+.add:hover {
+  background-color: #2464d9;
+  border-color: #2464d9;
+}
+
+/* Remove button */
+.remove {
+  background-color: transparent;
+  color: #e47777;
+  border: 1px solid #653b40;
+}
+
+.remove:hover {
+  background-color: #48282d;
+  border-color: #b95760;
+  color: #ff9999;
+}

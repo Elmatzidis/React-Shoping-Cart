@@ -1,0 +1,112 @@
+
+.home {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px 8%;
+  box-sizing: border-box;
+
+  background-color: #18191f;
+  color: #f1f1f3;
+}
+
+/* Hero section */
+.hero {
+  max-width: 750px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #a5a6af;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.hero h1 span {
+  color: #a5a6af;
+}
+
+.subtitle {
+  max-width: 550px;
+  margin: 24px auto 32px;
+
+  color: #a5a6af;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* Shop button */
+.shopButton {
+  display: inline-block;
+  padding: 14px 28px;
+
+  background-color: #f1f1f3;
+  color: #202127;
+
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.shopButton:hover {
+  background-color: #d5d5dc;
+  transform: translateY(-3px);
+}
+
+/* Features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+
+  max-width: 1000px;
+  width: 100%;
+  margin: 100px auto 0;
+}
+
+.features div {
+  padding: 24px;
+  background-color: #202127;
+  border: 1px solid #383941;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.features h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.features p {
+  margin-bottom: 0;
+  color: #a5a6af;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+  .home {
+    padding: 50px 20px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+    margin-top: 60px;
+  }
+}
